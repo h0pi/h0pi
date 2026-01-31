@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 IT student exploring full-stack development with .NET, Flutter, and SQL.<br>Interested in AI integration and clean software architecture.
+👨‍💻 IT student exploring full-stack development.<br>Interested in AI integration and clean software architecture.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ammar-hopovac-baa7582a8) 
 
