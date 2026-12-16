@@ -1,8 +1,15 @@
-# 💫 About Me:
-👨‍💻 IT student exploring full-stack development.<br>Interested in AI integration and clean software architecture.
+# Hi, I'm Ammar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ammar-hopovac-baa7582a8) 
+Software & AI engineer from Bosnia and Herzegovina, in the final year of a Software Engineering degree. I build full-stack apps with .NET and Angular, and I'm moving deeper into machine learning and AI.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+**[ammarhopovac.com](https://ammarhopovac.com)** · [LinkedIn](https://www.linkedin.com/in/ammar-hopovac/) · [Email](mailto:ammy.hopi@gmail.com)
+
+## Projects
+
+- **[Citra](https://github.com/h0pi/Citra)**: an AI assistant that answers from a company's own documents and links every answer to the exact passage. [Live demo](https://citra-demo.germanywestcentral.cloudapp.azure.com)
+- **[Cube agent](https://github.com/h0pi/2x2x2-cube)**: a reinforcement learning agent that teaches itself to solve a 2×2×2 Rubik's cube.
+- **[CutCal](https://github.com/h0pi/CutCal)**: salon booking with mobile and desktop apps, and a recommendation model that learns from bookings.
+- **[Search visibility research](https://h0pi.github.io/flyrank-ml-intenrship/)**: a model that ranks 74,000 web pages by their risk of losing Google visibility, from my machine learning internship at FlyRank.
+
+More about each one, including the problems I had to solve, is on [my website](https://ammarhopovac.com/selected-work).
 
