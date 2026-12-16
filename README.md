@@ -2,14 +2,8 @@
 
 Software & AI engineer from Bosnia and Herzegovina, in the final year of a Software Engineering degree. I build full-stack apps with .NET and Angular, and I'm moving deeper into machine learning and AI.
 
-**[ammarhopovac.com](https://ammarhopovac.com)** · [LinkedIn](https://www.linkedin.com/in/ammar-hopovac/) · [Email](mailto:ammy.hopi@gmail.com)
+My projects, experience and CV are on my portfolio.
 
-## Projects
-
-- **[Citra](https://github.com/h0pi/Citra)**: an AI assistant that answers from a company's own documents and links every answer to the exact passage. [Live demo](https://citra-demo.germanywestcentral.cloudapp.azure.com)
-- **[Cube agent](https://github.com/h0pi/2x2x2-cube)**: a reinforcement learning agent that teaches itself to solve a 2×2×2 Rubik's cube.
-- **[CutCal](https://github.com/h0pi/CutCal)**: salon booking with mobile and desktop apps, and a recommendation model that learns from bookings.
-- **[Search visibility research](https://h0pi.github.io/flyrank-ml-intenrship/)**: a model that ranks 74,000 web pages by their risk of losing Google visibility, from my machine learning internship at FlyRank.
-
-More about each one, including the problems I had to solve, is on [my website](https://ammarhopovac.com/selected-work).
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-30363d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48cGF0aCBkPSJNMyAxMmgxOE0xMiAzYzUgNSA1IDEzIDAgMThNMTIgM2MtNSA1LTUgMTMgMCAxOCIvPjwvc3ZnPg%3D%3D)](https://ammarhopovac.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01Wk0zIDkuNzVoNHYxMUgzdi0xMVptNi41IDBoMy44djEuNWguMDZjLjUzLS45NSAxLjgzLTEuOTUgMy43Ny0xLjk1IDQuMDMgMCA0Ljc3IDIuNiA0Ljc3IDUuOTh2NS40N2gtNHYtNC44NWMwLTEuMTYtLjAyLTIuNjUtMS42Mi0yLjY1LTEuNjIgMC0xLjg3IDEuMjYtMS44NyAyLjU3djQuOTNoLTR2LTExWiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/ammar-hopovac/)
+[![Email](https://img.shields.io/badge/Email-30363d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxyZWN0IHg9IjMiIHk9IjUiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNCIgcng9IjIiLz48cGF0aCBkPSJtMyA3IDkgNiA5LTYiLz48L3N2Zz4%3D)](mailto:ammy.hopi@gmail.com)
